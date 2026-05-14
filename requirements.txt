@@ -1,0 +1,2 @@
+# No se requieren librerias externas para ejecutar este proyecto.
+# Tkinter y unittest forman parte de la instalacion estandar de Python.
